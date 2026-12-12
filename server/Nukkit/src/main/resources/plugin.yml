@@ -1,0 +1,15 @@
+name: KajiuliBot
+main: agent.nukkit.HuHoBotNukkit
+version: '${version}'
+api: ["1.0.5"]
+load: POSTWORLD
+author: "HuoHuas001"
+prefix: "KajiuliBot"
+commands:
+  kajiuli:
+    description: KajiuliBot control command
+    usage: "/kajiuli reload"
+    permission: kajiuli.command
+permissions:
+  kajiuli.command:
+    default: op
